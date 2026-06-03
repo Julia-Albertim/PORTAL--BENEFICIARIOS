@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Benner Beneficiários</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --secondary-color: #f8f9fa;
+            --text-color: #333;
+            --sidebar-width: 280px;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            display: flex;
+            color: var(--text-color);
+            background-color: #fff;
+        }
+
+        /* Sidebar Styles */
+        #sidebar {
+            width: var(--sidebar-width);
+            height: 100vh;
+            background-color: var(--secondary-color);
+            border-right: 1px solid #ddd;
+            position: fixed;
+            overflow-y: auto;
+            padding: 20px 0;
+        }
+
+        #sidebar h2 {
+            padding: 0 20px;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        #sidebar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #sidebar li {
+            padding: 10px 20px;
+            cursor: pointer;
+            border-bottom: 1px solid #eee;
+            transition: background 0.3s;
+            font-size: 0.95rem;
+        }
+
+        #sidebar li:hover {
+            background-color: #e9ecef;
+        }
+
+        #sidebar li.active {
+            background-color: var(--primary-color);
+            color: white;
+        }
+
+        /* Content Styles */
+        #content {
+            margin-left: var(--sidebar-width);
+            padding: 40px;
+            flex-grow: 1;
+            max-width: 900px;
+        }
+
+        .step-section {
+            display: none;
+        }
+
+        .step-section.active {
+            display: block;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+        }
+
+        .description {
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .video-container {
+            background-color: #000;
+            aspect-ratio: 16 / 9;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            border-radius: 8px;
+            margin-top: 20px;
+            position: relative;
+        }
+
+        .video-placeholder {
+            text-align: center;
+        }
+
+        .video-placeholder p {
+            margin: 0;
+            font-style: italic;
+            color: #ccc;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+            }
+            #sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                border-right: none;
+                border-bottom: 1px solid #ddd;
+            }
+            #content {
+                margin-left: 0;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav id="sidebar">
+        <h2>Guia Benner Beneficiários</h2>
+        <ul id="menu">
+            <li onclick="showStep('step1')" class="active">1. Acessar ao sistema</li>
+            <li onclick="showStep('step2')">2. Rede de Atendimento</li>
+            <li onclick="showStep('step3')">3. Realizar cadastro</li>
+            <li onclick="showStep('step4')">4. Visualizar avisos</li>
+            <li onclick="showStep('step5')">5. Dados cadastrais e Planos</li>
+            <li onclick="showStep('step6')">6. Atualização Cadastral</li>
+            <li onclick="showStep('step7')">7. Incluir Dependente</li>
+            <li onclick="showStep('step8')">8. Histórico de Atualização</li>
+            <li onclick="showStep('step9')">9. Extratos</li>
+            <li onclick="showStep('step10')">10. Autorizações</li>
+            <li onclick="showStep('step11')">11. Solicitação de reembolso</li>
+            <li onclick="showStep('step12')">12. Histórico de reembolso</li>
+            <li onclick="showStep('step13')">13. Carteirinha</li>
+            <li onclick="showStep('step14')">14. Transferência de Arquivos</li>
+            <li onclick="showStep('step15')">15. Demonstrativo de IRRF</li>
+            <li onclick="showStep('step16')">16. Fale conosco</li>
+        </ul>
+    </nav>
+
+    <main id="content">
+        <!-- Step 1 -->
+        <div id="step1" class="step-section active">
+            <h1>1. Acessar ao sistema</h1>
+            <div class="description">
+                <p>Para acessar o sistema, o beneficiário deve inserir o login e a senha e, em seguida, clicar no comando <strong>“ACESSAR”</strong>. O campo de login permite a utilização de e-mail, CPF ou código do beneficiário na operadora.</p>
+            </div>
+                <div class="video-container">
+            <img src="videos/login.jpg" alt="Passo 01" style="max-width:100%;">
+        </div>
+            </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div id="step2" class="step-section">
+            <h1>2. Acessar Rede de Atendimento</h1>
+            <div class="description">
+                <p>Para o beneficiário visualizar a rede de atendimento vinculada à operadora, deverá seguir os passos indicados na interface de busca, filtrando por prestadores, especialidades ou localização.</p>
+            </div>
+           <div class="video-container">
+    <video controls width="100%">
+        <source src="videos/rede-atendimento.mp4" type="video/mp4">
+        Seu navegador não suporta vídeos.
+    </video>
+</div>
+        </div>
+
+        <!-- Step 3 -->
+        <div id="step3" class="step-section">
+            <h1>3. Realizar cadastro</h1>
+            <div class="description">
+                <p>Beneficiários vinculados ao plano que ainda não possuem acesso ao Portal poderão realizar o seu cadastro. Para isso, será necessário informar: CPF, número do cartão ou código do beneficiário, data de nascimento e e-mail.</p>
+                <p>Após a conclusão, você receberá uma senha provisória por e-mail para o primeiro acesso.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_03.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div id="step4" class="step-section">
+            <h1>4. Visualizar avisos cadastrados</h1>
+            <div class="description">
+                <p>Na tela inicial, logo abaixo de <strong>“AVISOS RECENTES”</strong>, você encontrará comunicados importantes da operadora. Clique no aviso para ler o conteúdo completo.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_04.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div id="step5" class="step-section">
+            <h1>5. Visualizar Dados cadastrais e Planos</h1>
+            <div class="description">
+                <p>Acesse o comando <strong>“Meus Dados”</strong> para visualizar suas informações pessoais (nome, e-mail, endereço) e detalhes dos seus planos vigentes, incluindo carências.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_05.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 6 -->
+        <div id="step6" class="step-section">
+            <h1>6. Solicitação de Atualização Cadastral</h1>
+            <div class="description">
+                <p>Utilize o comando <strong>“Atualização Cadastral”</strong> para solicitar mudanças de endereço, alteração de dados pessoais ou gestão de dependentes no plano.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_06.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 7 -->
+        <div id="step7" class="step-section">
+            <h1>7. Solicitar inclusão de beneficiário dependente</h1>
+            <div class="description">
+                <p>O beneficiário titular (responsável financeiro) pode solicitar a inclusão de novos dependentes diretamente pelo portal, seguindo o fluxo de envio de documentos necessários.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_07.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 8 -->
+        <div id="step8" class="step-section">
+            <h1>8. Histórico de solicitações de atualização</h1>
+            <div class="description">
+                <p>Acompanhe o status e o histórico de todas as suas solicitações de alteração cadastral feitas anteriormente.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_08.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 9 -->
+        <div id="step9" class="step-section">
+            <h1>9. Visualização dos extratos</h1>
+            <div class="description">
+                <p>Nesta seção você pode consultar diversos extratos:</p>
+                <ul>
+                    <li><strong>Reembolso:</strong> Acompanhe valores solicitados e pagos por ano.</li>
+                    <li><strong>Coparticipação:</strong> Veja os valores por competência.</li>
+                    <li><strong>Utilização:</strong> Detalhamento de consultas, exames e internações.</li>
+                    <li><strong>Histórico Financeiro:</strong> Visualize e imprima boletos ou comprovantes.</li>
+                </ul>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_09.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 10 -->
+        <div id="step10" class="step-section">
+            <h1>10. Consultar autorizações</h1>
+            <div class="description">
+                <p>Acompanhe o andamento das suas solicitações de autorização de procedimentos e exames diretamente pelo portal.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_10.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 11 -->
+        <div id="step11" class="step-section">
+            <h1>11. Solicitação de reembolso</h1>
+            <div class="description">
+                <p>O responsável financeiro pode abrir novas solicitações de reembolso anexando as notas fiscais e comprovantes necessários.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_11.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 12 -->
+        <div id="step12" class="step-section">
+            <h1>12. Visualizar histórico de reembolso</h1>
+            <div class="description">
+                <p>Confira o status das solicitações de reembolso já realizadas e veja o detalhamento de cada processo.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_12.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 13 -->
+        <div id="step13" class="step-section">
+            <h1>13. Visualização da Carteirinha</h1>
+            <div class="description">
+                <p>Visualize a carteirinha digital do titular e de todos os dependentes. Útil para atendimento quando não estiver com o documento físico.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_13.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 14 -->
+        <div id="step14" class="step-section">
+            <h1>14. Transferência de Arquivos</h1>
+            <div class="description">
+                <p>Envie documentos e formulários para a operadora de forma segura e acompanhe os arquivos já enviados.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_14.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 15 -->
+        <div id="step15" class="step-section">
+            <h1>15. Demonstrativo de IRRF</h1>
+            <div class="description">
+                <p>Solicite e faça o download do demonstrativo de Imposto de Renda (IRRF) para sua declaração anual.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_15.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 16 -->
+        <div id="step16" class="step-section">
+            <h1>16. Fale conosco (SAC)</h1>
+            <div class="description">
+                <p>Acesse os canais oficiais de comunicação da operadora para tirar dúvidas ou registrar reclamações.</p>
+            </div>
+            <div class="video-container">
+                <div class="video-placeholder">
+                    <p>Espaço para o vídeo: <strong>passo_16.mp4</strong></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function showStep(stepId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.step-section');
+            sections.forEach(section => section.classList.remove('active'));
+
+            // Deactivate all menu items
+            const menuItems = document.querySelectorAll('#menu li');
+            menuItems.forEach(item => item.classList.remove('active'));
+
+            // Show selected section
+            document.getElementById(stepId).classList.add('active');
+
+            // Activate corresponding menu item
+            const activeIndex = Array.from(sections).indexOf(document.getElementById(stepId));
+            menuItems[activeIndex].classList.add('active');
+
+            // Scroll to top of content
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
